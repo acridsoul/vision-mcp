@@ -5,3 +5,4 @@ __pycache__/
 test_images/*
 !test_images/.gitkeep
 .DS_Store
+.claude/
