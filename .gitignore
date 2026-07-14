@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+test_images/*
+!test_images/.gitkeep
+.DS_Store
